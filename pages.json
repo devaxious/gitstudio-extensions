@@ -1,13 +1,9 @@
 {
   "id": "pages",
   "name": "نشر موقع HTML",
-  "desc": "بيفعّل GitHub Pages على مجلد فيه index.html ويديك اللينك، وبيتعامل مع: الصفحات مقفولة، الصفحات على فرع تاني، مفيش index.html، والصلاحية الناقصة.",
+  "desc": "يفعّل GitHub Pages على ريبو، ويوريك لينك الموقع وحالته، وتقدر توقفه أو تمسحه.",
   "icon": "🌐",
   "version": "1.0.0",
-  "fields": [
-    { "id": "repo", "label": "الريبو", "placeholder": "owner/repo", "required": true },
-    { "id": "branch", "label": "الفرع", "def": "main", "required": true },
-    { "id": "path", "label": "المجلد اللي فيه index.html", "def": "/", "placeholder": "/ أو docs" }
-  ],
+  "fields": [],
   "action": { "type": "pages" }
 }
