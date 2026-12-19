@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "extensions": [
+    {
+      "id": "pages",
+      "name": "نشر موقع HTML",
+      "desc": "ينشر مجلد من ريبو كموقع على GitHub Pages، ويديك اللينك",
+      "icon": "🌐",
+      "version": "1.0.0",
+      "file": "pages.json"
+    },
+    {
+      "id": "readme",
+      "name": "README احترافي",
+      "desc": "يفتح فورم صفحة المشروع وتحط منه شرح وصورة ولينكات",
+      "icon": "📝",
+      "version": "1.0.0",
+      "file": "readme.json"
+    }
+  ]
+}
