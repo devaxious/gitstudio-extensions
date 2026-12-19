@@ -1,0 +1,9 @@
+{
+  "id": "readme",
+  "name": "README احترافي",
+  "desc": "بيفتح فورم صفحة المشروع: اسم، شرح، صورة، لينكات، وبيكتب الـ README في الريبو.",
+  "icon": "📝",
+  "version": "1.0.0",
+  "fields": [],
+  "action": { "type": "readme" }
+}
